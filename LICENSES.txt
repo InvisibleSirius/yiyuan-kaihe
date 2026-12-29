@@ -1,3 +1,43 @@
+Q3 · 一院开合 · Poly Haven CC0 · Kirill Sannikov 中式家具与生活器物等，网格转换、比例与材质调整。
+https://polyhaven.com/a/antique_ceramic_vase_01
+https://polyhaven.com/a/wooden_bucket_01
+https://polyhaven.com/a/wooden_broom
+https://polyhaven.com/a/carved_wooden_plate
+https://polyhaven.com/a/wicker_basket_02
+https://polyhaven.com/a/food_pears_asian_01
+https://polyhaven.com/a/wooden_bookshelf_worn
+https://polyhaven.com/a/chinese_armchair
+https://polyhaven.com/a/chinese_cabinet
+https://polyhaven.com/a/chinese_chandelier
+https://polyhaven.com/a/chinese_commode
+https://polyhaven.com/a/chinese_console_table
+https://polyhaven.com/a/chinese_screen_panels
+https://polyhaven.com/a/chinese_sofa
+https://polyhaven.com/a/chinese_stool
+https://polyhaven.com/a/chinese_tea_table
+《一院开合》井畔与溪石 · 2026-12-29
+Quixel Megascans — Mossy Rock (rdyqj), Fab Standard License. Low GLB 分离、压缩、调整法线强度与实例摆放。仅供项目内使用，勿单独分发。
+https://www.fab.com/listings/12c6a453-436a-4c2e-9fa9-f33ea12a2e71
+https://www.fab.com/eula
+Poly Haven — Fern 02, CC0. 取 fern_02_b，压缩几何、颜色及透明度贴图。
+https://polyhaven.com/a/fern_02
+
+Q2 · Poly Haven · CC0 https://polyhaven.com/license
+The Shed / Wicker Basket 01 https://polyhaven.com/a/wicker_basket_01
+Pine Forest / Rock Moss Set 01, rock03 https://polyhaven.com/a/rock_moss_set_01
+A Verdant Trail / Rock Face 03 https://polyhaven.com/a/rock_face_03
+Rough Wood https://polyhaven.com/a/rough_wood
+Worn Plaster Wall https://polyhaven.com/a/worn_plaster_wall
+藤篮和溪石经 Blender 减面、压缩与分件摆放。木材、灰墙及石面采用颜色、法线及粗糙度离线混合。
+
+# NVIDIA SimReady Assets · 实验版陶器
+
+2026-12-29 洛杉矶时间。NVIDIA 发布，两项素材包内均附 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) 许可，见 pot_LICENSE.txt、bowl_LICENSE.txt。仅在实验副本使用。发布作品时保留相应署名、许可、来源和修改说明。以下两项可按实际采用情况分别引用。
+
+- NVIDIA，SimReady Assets，[decor_pot_ceramicLarge_a01](https://huggingface.co/datasets/nvidia/simready-assets/tree/main/decor_pot_ceramicLarge_a01)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。由原网格减面，转换坐标、归一化，缩放并合并陶器及土壤底色贴图，转为 JSON 与 JPEG。
+- NVIDIA，SimReady Assets，[dishware_bowl_decor_old_a01](https://huggingface.co/datasets/nvidia/simready-assets/tree/main/dishware_bowl_decor_old_a01)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。由原网格减面，转换坐标、归一化，缩放底色贴图，转为 JSON 与 JPEG。
+
+
 MapSynth · xirtus
 https://github.com/xirtus/MapSynth/tree/f214b8ba8571c7a2834779e0368d5d0a961302d5
 Mozilla Public License 2.0 · https://www.mozilla.org/MPL/2.0/
