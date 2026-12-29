@@ -30,9 +30,9 @@ Rough Wood https://polyhaven.com/a/rough_wood
 Worn Plaster Wall https://polyhaven.com/a/worn_plaster_wall
 藤篮和溪石经 Blender 减面、压缩与分件摆放。木材、灰墙及石面采用颜色、法线及粗糙度离线混合。
 
-# NVIDIA SimReady Assets · 实验版陶器
+# NVIDIA SimReady Assets · 井畔陶器
 
-2026-12-29 洛杉矶时间。NVIDIA 发布，两项素材包内均附 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) 许可，见 pot_LICENSE.txt、bowl_LICENSE.txt。仅在实验副本使用。发布作品时保留相应署名、许可、来源和修改说明。以下两项可按实际采用情况分别引用。
+2026-12-29 洛杉矶时间。NVIDIA 发布，两项素材包内均附 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) 许可，见 pot_LICENSE.txt、bowl_LICENSE.txt。Q3 使用以下两项素材。
 
 - NVIDIA，SimReady Assets，[decor_pot_ceramicLarge_a01](https://huggingface.co/datasets/nvidia/simready-assets/tree/main/decor_pot_ceramicLarge_a01)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。由原网格减面，转换坐标、归一化，缩放并合并陶器及土壤底色贴图，转为 JSON 与 JPEG。
 - NVIDIA，SimReady Assets，[dishware_bowl_decor_old_a01](https://huggingface.co/datasets/nvidia/simready-assets/tree/main/dishware_bowl_decor_old_a01)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。由原网格减面，转换坐标、归一化，缩放底色贴图，转为 JSON 与 JPEG。
